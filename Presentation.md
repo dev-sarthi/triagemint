@@ -14,7 +14,7 @@ Developer — https://github.com/dev-sarthi
 Portfolio — https://www.parthsarthi.tech/
 
 **Before recording**  
-Add verified project and demo links to the description when available. Open the dashboard, the [funding announcement](https://telli.com/articles/telli-raises-seed-round-to-build-ai-customer-operations), [dated coverage](https://tech.eu/2026/07/23/telli-secures-15m-seed-to-automate-customer-facing-operations), [pricing](https://www.telli.com/pricing), model code and schema in separate tabs. Use one browser profile. Hide personal data, credentials and notifications. Practice with sample data. If a label or prediction differs, describe what you see. Upload as unlisted and check playback before sharing.
+Open the dashboard, the [funding announcement](https://telli.com/articles/telli-raises-seed-round-to-build-ai-customer-operations), [dated coverage](https://tech.eu/2026/07/23/telli-secures-15m-seed-to-automate-customer-facing-operations), [pricing](https://www.telli.com/pricing), model code and schema in separate tabs. Use one browser profile. Hide personal data, credentials and notifications. Practice with sample data. If a label or prediction differs, describe what you see. Upload as unlisted and check playback before sharing.
 
 ## Script and screen sequence
 
@@ -82,7 +82,7 @@ When a message arrives, the classifier uses the learned word frequencies to comp
 
 *Show hosted/public/triagemint/sw.js and hosted/api/triagemint.js.*
 
-The browser sends the message to the tickets API. The server checks its length and saves the prediction with the message in SQLite. A random cookie identifies the browser’s queue. The API uses that identifier to limit which records it reads or changes. Clearing that cookie loses access to the original queue, so this approach is best suited to a demo.
+The public demo sends the message to a Node API for classification. The browser stores the result in an IndexedDB object store called tickets. Each ticket has a unique identifier. If the API is unreachable, the same model runs locally and the result identifies the fallback. Clearing site data removes the queue. The separate local server edition uses SQLite instead.
 
 ### 5:45–6:15 | Conclusion
 
