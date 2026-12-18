@@ -9,6 +9,8 @@ I built TriageMint for Assignment 8 at Hi-Tech Institute of Engineering & Techno
 
 Inspiration came from telli’s work in customer operations. This independent student project focuses on human review. It uses a small original training set and makes no external AI calls.
 
+Demo https://www.parthsarthi.tech/triagemint/  
+Source https://github.com/dev-sarthi/triagemint  
 Research — https://telli.com/articles/telli-raises-seed-round-to-build-ai-customer-operations  
 Developer — https://github.com/dev-sarthi  
 Portfolio — https://www.parthsarthi.tech/

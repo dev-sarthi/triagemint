@@ -22,7 +22,9 @@ TriageMint narrows the problem to explainable ticket routing. I wrote the classi
 
 ## Screenshots
 
-![Local dashboard after analyzing a duplicate charge](screenshots/desktop.jpg)
+![Server prediction on the public website](screenshots/live.jpg)
+
+[Mobile dashboard at 390 pixels](screenshots/mobile.jpg) · [Local SQLite edition](screenshots/desktop.jpg)
 
 ## Technology stack and open source
 
