@@ -1,0 +1,8 @@
+CREATE TABLE IF NOT EXISTS tickets(
+ id TEXT PRIMARY KEY,
+ owner TEXT NOT NULL,
+ text TEXT NOT NULL,
+ prediction TEXT NOT NULL,
+ done INTEGER NOT NULL DEFAULT 0 CHECK(done IN (0,1)),
+ created INTEGER NOT NULL
+);
